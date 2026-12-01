@@ -1,0 +1,10 @@
+torch
+numpy
+pytest
+tensorboard
+matplotlib
+scikit-learn
+pillow
+plotly
+tokenizers
+datasets

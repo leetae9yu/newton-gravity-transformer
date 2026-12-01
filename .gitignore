@@ -1,0 +1,110 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+venv/
+ENV/
+env/
+.venv/
+
+# IDE / Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.nox/
+
+# AI Assistant memory files (private)
+AGENTS.md
+GEMINI.md
+
+
+# Logs
+*.log
+*.out
+*.pid
+logs/
+runs/
+tensorboard/
+
+# OS
+.DS_Store
+Thumbs.db
+nul
+
+# Checkpoints (large files - use Git LFS or HF Hub)
+checkpoints/
+checkpoints_ideal/
+*.pt
+*.pth
+*.pkl
+*.ckpt
+
+# Data (download via prepare_data.py)
+data/
+
+# Generated results
+results/
+reports/
+total_results/
+w3_25m_results/
+w3_25m_results_latest/
+
+# User Learning Workspace
+learn_ngt/
+
+# Local / tooling
+runpodctl.exe
+*.zip
+*.tar.xz
+*.tgz
+.gitattributes
+
+# Optional analysis / internal docs (not tracked)
+FUTURE.md
+GUIDE.md
+compare_runs.py
+generate_report.py
+run_experiments.sh
+test_ngt.py
+visualize_coords.py
+reports/Summary.md
+
+# Keep repo focused on NGT chat/training core only
+*.sh
+train_shakespeare_vanilla.py
+vanilla_model.py
+
+# Experiment artifacts (not source)
+5k-v0.1/
+assets/
+
+# In Progress
+BOTTLENECK_ANALYSIS.md
+TROUBLESHOOTING.md
